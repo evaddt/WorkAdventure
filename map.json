@@ -1,0 +1,396 @@
+{
+  "compressionlevel": -1,
+  "height": 40,
+  "infinite": false,
+  "layers": [
+    {
+      "data": [
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+        3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+      ],
+      "height": 40,
+      "id": 1,
+      "name": "Ground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 40,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "draworder": "topdown",
+      "id": 2,
+      "name": "floorLayer",
+      "objects": [
+        {
+          "height": 192,
+          "id": 1,
+          "name": "Bureau 1",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "office1"}
+          ],
+          "visible": true,
+          "width": 192,
+          "x": 32,
+          "y": 64
+        },
+        {
+          "height": 192,
+          "id": 2,
+          "name": "Bureau 2",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "office2"}
+          ],
+          "visible": true,
+          "width": 192,
+          "x": 288,
+          "y": 64
+        },
+        {
+          "height": 192,
+          "id": 3,
+          "name": "Bureau 3",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "office3"}
+          ],
+          "visible": true,
+          "width": 192,
+          "x": 544,
+          "y": 64
+        },
+        {
+          "height": 160,
+          "id": 4,
+          "name": "Salle Pause Nord",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "breakroom_north"}
+          ],
+          "visible": true,
+          "width": 256,
+          "x": 160,
+          "y": 320
+        },
+        {
+          "height": 160,
+          "id": 5,
+          "name": "Salle Pause Sud",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "breakroom_south"}
+          ],
+          "visible": true,
+          "width": 256,
+          "x": 480,
+          "y": 320
+        },
+        {
+          "height": 320,
+          "id": 6,
+          "name": "Plage",
+          "type": "",
+          "properties": [
+            {"name": "zone", "type": "string", "value": "beach"}
+          ],
+          "visible": true,
+          "width": 768,
+          "x": 0,
+          "y": 480
+        }
+      ],
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "draworder": "topdown",
+      "id": 3,
+      "name": "start",
+      "objects": [
+        {
+          "height": 32,
+          "id": 10,
+          "name": "spawn",
+          "type": "spawn",
+          "properties": [
+            {"name": "startLayer", "type": "bool", "value": true}
+          ],
+          "visible": true,
+          "width": 32,
+          "x": 368,
+          "y": 400
+        }
+      ],
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "draworder": "topdown",
+      "id": 4,
+      "name": "collisions",
+      "objects": [
+        {
+          "height": 32,
+          "id": 20,
+          "name": "wall_office1_top",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 32,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "wall_office1_bottom",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 32,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "wall_office2_top",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 288,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "wall_office2_bottom",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 288,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "wall_office3_top",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 544,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "wall_office3_bottom",
+          "type": "collision",
+          "visible": true,
+          "width": 192,
+          "x": 544,
+          "y": 224
+        }
+      ],
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "draworder": "topdown",
+      "id": 5,
+      "name": "jitsi",
+      "objects": [
+        {
+          "height": 96,
+          "id": 30,
+          "name": "Réunion Bureau 1",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-bureau1"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 96,
+          "x": 80,
+          "y": 112
+        },
+        {
+          "height": 96,
+          "id": 31,
+          "name": "Réunion Bureau 2",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-bureau2"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 96,
+          "x": 336,
+          "y": 112
+        },
+        {
+          "height": 96,
+          "id": 32,
+          "name": "Réunion Bureau 3",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-bureau3"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 96,
+          "x": 592,
+          "y": 112
+        },
+        {
+          "height": 96,
+          "id": 33,
+          "name": "Pause Nord",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-pause-nord"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 96,
+          "x": 240,
+          "y": 368
+        },
+        {
+          "height": 96,
+          "id": 34,
+          "name": "Pause Sud",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-pause-sud"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 96,
+          "x": 560,
+          "y": 368
+        },
+        {
+          "height": 128,
+          "id": 35,
+          "name": "Plage détente",
+          "type": "jitsi",
+          "properties": [
+            {"name": "jitsiRoom", "type": "string", "value": "brandtobe-plage"},
+            {"name": "jitsiConfig", "type": "string", "value": "{\"startWithVideoMuted\": false}"}
+          ],
+          "visible": true,
+          "width": 256,
+          "x": 256,
+          "y": 560
+        }
+      ],
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "nextlayerid": 6,
+  "nextobjectid": 40,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.10.2",
+  "tileheight": 32,
+  "tilesets": [
+    {
+      "columns": 8,
+      "firstgid": 1,
+      "image": "tileset.png",
+      "imageheight": 192,
+      "imagewidth": 256,
+      "margin": 0,
+      "name": "Office Tileset",
+      "spacing": 0,
+      "tilecount": 48,
+      "tileheight": 32,
+      "tilewidth": 32,
+      "tiles": [
+        {
+          "id": 0,
+          "properties": [{"name": "collides", "type": "bool", "value": true}]
+        },
+        {
+          "id": 2,
+          "properties": [{"name": "floorType", "type": "string", "value": "wood"}]
+        }
+      ]
+    }
+  ],
+  "tilewidth": 32,
+  "type": "map",
+  "version": "1.10",
+  "width": 40,
+  "properties": [
+    {
+      "name": "mapName",
+      "type": "string",
+      "value": "Brand To Be HQ"
+    },
+    {
+      "name": "script",
+      "type": "string",
+      "value": "map.js"
+    },
+    {
+      "name": "startLayer",
+      "type": "string",
+      "value": "start"
+    }
+  ]
+}
